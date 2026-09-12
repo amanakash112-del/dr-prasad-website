@@ -19,7 +19,7 @@ function trackEvent(eventName, params) {
    everywhere on the site (all call/WhatsApp links update via JS).
    Format: 10-digit Indian mobile number, no spaces or dashes.
    ================================================================= */
-const PHONE = '7258968821';
+const PHONE = '9204917428';
 /* ================================================================= */
 
 const PHONE_DISPLAY = `+91 ${PHONE.slice(0, 5)} ${PHONE.slice(5)}`;
